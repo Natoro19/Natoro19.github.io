@@ -1,5 +1,3 @@
-# Política de privacidad de "Gestor de Tareas"
-
 **Última actualización:** 15 de diciembre de 2026
 
 Esta política describe cómo la aplicación **Gestor de Tareas** ("la aplicación"), disponible para Windows a través de la Microsoft Store, trata la información de sus usuarios.
