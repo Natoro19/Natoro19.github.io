@@ -35,7 +35,3 @@ La aplicación no recopila información personal de ningún usuario, incluidos l
 ## 8. Cambios en esta política
 
 Si esta política cambia, publicaremos la versión actualizada en esta página y modificaremos la fecha de "Última actualización".
-
-## 9. Contacto
-
-Si tienes preguntas sobre esta política, escríbenos a: **tu-correo@ejemplo.com**
